@@ -52,11 +52,13 @@
     --cream-dark: #F0EAE0;
     --navy: #0A1628;
     --navy-mid: #12213a;
-    --gold: #A8843C;
+    --gold: #80622A;
     --gold-bright: #c9a455;
     --taupe: #6B6258;
     --rule: rgba(168,132,60,0.25);
   }
+  /* Deeper gold reads on cream; navy sections keep the original gold. */
+  .hero-left, .partnerships-section, .audience-quote { --gold: #A8843C; }
 
   * { margin: 0; padding: 0; box-sizing: border-box; }
   html { scroll-behavior: smooth; }
@@ -262,7 +264,7 @@
     font-weight: 500;
     letter-spacing: 0.2em;
     text-transform: uppercase;
-    color: rgba(249,245,238,0.4);
+    color: rgba(249,245,238,0.65);
   }
 
   /* ── SELECTED PRESS ── */
@@ -446,7 +448,7 @@
     font-family: 'Cormorant Garamond', serif;
     font-size: 2.5rem;
     font-weight: 300;
-    color: rgba(168,132,60,0.25);
+    color: #A07C36;
     line-height: 1;
   }
   .pillar-title {
@@ -726,11 +728,11 @@
     font-family: 'DM Sans', sans-serif;
     font-size: 0.72rem;
     letter-spacing: 0.1em;
-    color: rgba(249,245,238,0.3);
+    color: rgba(249,245,238,0.65);
   }
   footer a {
-    color: rgba(249,245,238,0.45);
-    text-decoration: none;
+    color: rgba(249,245,238,0.85);
+    text-decoration: underline;
   }
   footer a:hover { color: var(--gold-bright); }
 

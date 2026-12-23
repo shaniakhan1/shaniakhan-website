@@ -353,7 +353,7 @@ React keys must be passed directly to JSX without using spread:
           font-weight: 500;
           letter-spacing: 0.18em;
           text-transform: uppercase;
-          color: #A8843C;
+          color: #80622A;
           margin-bottom: 24px;
         }
 
@@ -413,7 +413,7 @@ React keys must be passed directly to JSX without using spread:
           font-weight: 400;
           line-height: 1.7;
           color: #0A1628;
-          opacity: 0.55;
+          opacity: 0.72;
           margin-bottom: 56px;
           max-width: 500px;
           font-style: italic;
@@ -530,7 +530,7 @@ React keys must be passed directly to JSX without using spread:
           font-size: 12px;
           font-weight: 400;
           color: #0A1628;
-          opacity: 0.4;
+          opacity: 0.72;
           letter-spacing: 0.04em;
         }
 
