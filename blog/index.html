@@ -308,7 +308,7 @@
 
 <section class="journal-pause" aria-label="Ocean at first light">
   <video id="journalOcean" autoplay muted loop playsinline preload="metadata" poster="/hero.jpg"><source src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663380647277/pqIbvckMlMXTOUOQ.mp4" type="video/mp4"></video>
-  <div class="journal-pause-copy"><p class="eyebrow" style="color:rgba(244,237,226,.85)">Read slowly</p><h2>Good ideas land differently when you are not rushing.</h2><p>Essays on building a life, a body of work, and a point of view worth returning to.</p><button id="journalOceanSound" class="sound-toggle" type="button" aria-pressed="false">Play ocean sound</button></div>
+  <div class="journal-pause-copy"><p class="eyebrow" style="color:rgba(244,237,226,.85)">Read slowly</p><h2>Good ideas land differently when you are not rushing.</h2><p>Essays on building a life, a body of work, and a point of view worth returning to.</p><button id="journalOceanSound" class="sound-toggle" type="button" aria-pressed="false">Play ocean sound</button> <button id="journalOceanMotion" class="sound-toggle" type="button" aria-controls="journalOcean">Pause video</button></div>
 </section>
 
 <div class="posts-section">
@@ -434,6 +434,8 @@
 <script>
   const journalOcean=document.getElementById('journalOcean'),journalOceanSound=document.getElementById('journalOceanSound');
   if(journalOcean&&journalOceanSound)journalOceanSound.addEventListener('click',()=>{journalOcean.muted=!journalOcean.muted;const on=!journalOcean.muted;journalOceanSound.textContent=on?'Mute ocean sound':'Play ocean sound';journalOceanSound.setAttribute('aria-pressed',String(on));if(on)journalOcean.play().catch(()=>{});});
+  const journalOceanMotion=document.getElementById('journalOceanMotion');
+  if(journalOcean&&journalOceanMotion){const sync=()=>{journalOceanMotion.textContent=journalOcean.paused?'Play video':'Pause video'};journalOcean.addEventListener('play',sync);journalOcean.addEventListener('pause',sync);journalOceanMotion.addEventListener('click',()=>{if(journalOcean.paused)journalOcean.play().catch(()=>{});else journalOcean.pause()});if(matchMedia('(prefers-reduced-motion: reduce)').matches){journalOcean.autoplay=false;journalOcean.pause()}sync()}
 </script>
 
 </body>

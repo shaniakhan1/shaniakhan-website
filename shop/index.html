@@ -821,6 +821,7 @@
     <h2>Make room for a life<br>that feels like yours.</h2>
     <p>Some rituals belong on a screen. Some want paper, a pen, and a table in the sunlight.</p>
     <button class="sound-toggle" id="tuscanySound" type="button" aria-pressed="false">Play Tuscany sound</button>
+    <button class="sound-toggle" id="tuscanyMotion" type="button" aria-controls="tuscanyAmbient">Pause video</button>
   </div>
 </section>
 
@@ -918,6 +919,18 @@
       tuscanySound.setAttribute('aria-pressed', String(isPlaying));
       if (isPlaying) tuscanyAmbient.play().catch(() => {});
     });
+  }
+  const tuscanyMotion = document.getElementById('tuscanyMotion');
+  if (tuscanyAmbient && tuscanyMotion) {
+    const sync = () => { tuscanyMotion.textContent = tuscanyAmbient.paused ? 'Play video' : 'Pause video'; };
+    tuscanyAmbient.addEventListener('play', sync);
+    tuscanyAmbient.addEventListener('pause', sync);
+    tuscanyMotion.addEventListener('click', () => {
+      if (tuscanyAmbient.paused) tuscanyAmbient.play().catch(() => {});
+      else tuscanyAmbient.pause();
+    });
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) { tuscanyAmbient.autoplay = false; tuscanyAmbient.pause(); }
+    sync();
   }
 </script>
 
