@@ -86,7 +86,7 @@
 
   * { margin: 0; padding: 0; box-sizing: border-box; }
   html { scroll-behavior: smooth; }
-  section[id], .numbers-band, #contact { scroll-margin-top: 5.5rem; }
+  section[id], .numbers-band, #contact { scroll-margin-top: 6.5rem; }
   @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
     * { transition: none !important; }
@@ -163,6 +163,10 @@
     text-transform: uppercase;
     color: var(--taupe);
     text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 0.35rem 0;
   }
   .nav-links a:hover { color: var(--gold); }
 
@@ -503,6 +507,11 @@
     font-size: 0.95rem;
     line-height: 1.75;
     color: var(--navy);
+  }
+  #long-bio {
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
   }
   .copy-btn {
     align-self: flex-start;
@@ -846,8 +855,8 @@
     margin-bottom: 0.2rem;
   }
   .contact-row-value {
-    font-family: 'Cormorant Garamond', serif;
-    font-size: 1.15rem;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 1rem;
     color: var(--navy);
     text-decoration: none;
   }
@@ -908,8 +917,9 @@
   @media (max-width: 600px) {
     .numbers-grid,
     .asset-photos { grid-template-columns: 1fr; }
-    .nav-links { gap: 0.65rem 0.9rem; }
+    .nav-links { gap: 0.15rem 0.9rem; }
     .hero-name { font-size: clamp(3rem, 16vw, 4.4rem); }
+    section[id], .numbers-band, #contact { scroll-margin-top: 8.5rem; }
   }
 
   @media print {
@@ -1309,11 +1319,14 @@
     status.textContent = message;
   }
   document.querySelectorAll('[data-copy]').forEach(function (button) {
+    var original = button.textContent;
     button.addEventListener('click', function () {
       var value = textFrom(button.getAttribute('data-copy'));
       if (navigator.clipboard && navigator.clipboard.writeText) {
         navigator.clipboard.writeText(value).then(function () {
-          announce(button.textContent.replace('Copy ', '') + ' copied.');
+          button.textContent = 'Copied';
+          announce(original.replace('Copy ', '') + ' copied.');
+          window.setTimeout(function () { button.textContent = original; }, 1800);
         }).catch(function () {
           announce('Copy failed. Select the bio text and copy it manually.');
         });
