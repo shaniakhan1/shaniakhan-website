@@ -36,7 +36,7 @@
     "image":"https://shaniakhan.com/mastermind/images/shania-hero.webp",
     "jobTitle":["Author","Founder","Creator","Brand Strategist"],
     "knowsAbout":["Nervous system regulation","Modern luxury","Editorial fashion","Personal style","Wealth identity","Soft power","Beauty branding"],
-    "sameAs":["https://instagram.com/iamshaniakhan","https://tiktok.com/@iamshaniakhan","https://www.facebook.com/Iamshaniakhan","https://www.youtube.com/@iamshaniakhan","https://substack.com/@iamshaniakhan"],
+    "sameAs":["https://instagram.com/iamshaniakhan","https://tiktok.com/@iamshaniakhan","https://www.facebook.com/Iamshaniakhan","https://www.youtube.com/@iamshaniakhan","https://substack.com/@iamshaniakhan","https://www.linkedin.com/in/shaniakhan1/"],
     "subjectOf":{"@type":"Article","headline":"Fashion manifestation : s’habiller pour réussir sa rentrée ?","url":"https://www.vogue.fr/article/mode-manifestation-shabiller-pour-reussir-sa-rentree","author":{"@type":"Person","name":"Alice Pfeiffer"},"publisher":{"@type":"Organization","name":"Vogue France"}}
   }
 }
@@ -111,6 +111,12 @@
     transition: color 0.2s;
   }
   .nav-back:hover { color: var(--gold); }
+  .nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 0.85rem 1.25rem;
+  }
 
   /* ── HERO SPLIT ── */
   .hero {
@@ -774,7 +780,10 @@
     <a href="/" class="nav-logo">
       <img src="/logo-transparent.png" alt="Shania Khan" />
     </a>
-    <a href="/about/" class="nav-back">About Shania &amp; Press</a>
+    <div class="nav-links">
+      <a href="/press/" class="nav-back">Press</a>
+      <a href="/about/" class="nav-back">About Shania</a>
+    </div>
   </div>
 </nav>
 
@@ -1089,6 +1098,10 @@
       <a href="mailto:shania@flpmarketinggroup.com" class="contact-row-value">shania@flpmarketinggroup.com</a>
     </div>
     <div class="contact-row">
+      <span class="contact-row-label">LinkedIn</span>
+      <a href="https://www.linkedin.com/in/shaniakhan1/" target="_blank" rel="noopener" class="contact-row-value">linkedin.com/in/shaniakhan1</a>
+    </div>
+    <div class="contact-row">
       <span class="contact-row-label">Instagram</span>
       <a href="https://instagram.com/iamshaniakhan" target="_blank" rel="noopener" class="contact-row-value">@iamshaniakhan</a>
     </div>
@@ -1106,7 +1119,7 @@
 
 <!-- FOOTER -->
 <footer>
-  <p><a href="/">shaniakhan.com</a> &nbsp;&middot;&nbsp; &copy; 2026 Shania Khan. All rights reserved.</p>
+  <p><a href="/">shaniakhan.com</a> &nbsp;&middot;&nbsp; <a href="/press/">Press kit</a> &nbsp;&middot;&nbsp; &copy; 2026 Shania Khan. All rights reserved.</p>
 </footer>
 
 </body>
