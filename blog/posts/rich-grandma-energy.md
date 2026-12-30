@@ -10,7 +10,7 @@ That is Rich Grandma Energy. And I wrote a book about it.
 
 ## What the Book Is About
 
-Rich Grandma Energy: The Death of the Good Girl is a No. 1 Amazon bestselling book about the internal shift that separates women who build things from women who keep getting ready to build things. It is about the death of the performance. The end of the apology. The beginning of operating from actual power rather than the appearance of it.
+Rich Grandma Energy: The Death of the Good Girl is an Amazon #1 New Release about the internal shift that separates women who build things from women who keep getting ready to build things. It is about the death of the performance. The end of the apology. The beginning of operating from actual power rather than the appearance of it.
 
 The book is not a self-help book in the traditional sense. It is not a list of habits or a morning routine or a five-step framework. It is a permission slip. A direct conversation about what it actually takes to stop shrinking and start moving from a completely different internal state.
 
