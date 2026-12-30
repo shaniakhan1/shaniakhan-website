@@ -8,14 +8,25 @@
   <script>
     // GitHub Pages 404 redirect fix for React subfolders
     // If the path starts with /mastermind, load the mastermind app
-    var path = window.location.pathname;
+    var path = window.location.pathname.replace(/\/{2,}/g, '/');
+    var search = window.location.search || '';
+    var hash = window.location.hash || '';
+
+    function go(url) {
+      window.location.replace(url);
+    }
+
     if (path === '/mastermind' || path.indexOf('/mastermind/') === 0) {
       // Store the intended path so the React app can restore it if needed
       sessionStorage.setItem('ghpages_redirect', path);
-      window.location.replace('/mastermind/');
+      go('/mastermind/');
+    } else if (/\/collections\/the-rich-grandma-energy-collection\/?$/i.test(path)) {
+      go('/books/rich-grandma-energy/' + search + hash);
+    } else if (/\/collections(\/|$)/i.test(path) || /\/products(\/|$)/i.test(path)) {
+      go('/shop/#planners');
     } else {
       // For all other 404s, redirect to the main site
-      window.location.replace('/');
+      go('/');
     }
   </script>
 </head>
