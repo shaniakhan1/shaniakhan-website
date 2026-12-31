@@ -38,6 +38,7 @@ input:focus-visible,textarea:focus-visible,button:focus-visible,a:focus-visible{
 <span data-when="open">$997. Fifteen chairs. <span data-seats>I like to know everyone's name.</span></span>
 <span data-when="full" hidden>All fifteen chairs are taken. Join the waitlist for the next group.</span>
 </div>
+<p data-when="open" data-early style="margin: 0; font-size: 20px; line-height: 1.5; max-width: 32em"><strong>Don't sit on it.</strong> Apply by Friday, January 22 at 5:00 pm Central. If you're in, we do your private setup call before the first class, so you walk into week one with a head start.</p>
 </div>
 </section>
 
@@ -91,7 +92,7 @@ input:focus-visible,textarea:focus-visible,button:focus-visible,a:focus-visible{
 <div data-open>
 <form id="theform" style="display: flex; flex-direction: column; gap: 24px; margin: 0">
 <h2 style="margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 400; font-size: clamp(44px, 5.4vw, 64px); line-height: 1.02">Apply for a chair</h2>
-<p style="margin: 0">I read every one of these myself. If we're a fit, I'll send your payment link. Applications close Friday, January 29 at 5:00 pm Central.</p>
+<p style="margin: 0">I read every one of these myself. If we're a fit, I'll send your payment link. <span data-early>Apply by Friday, January 22 at 5:00 pm Central to get your setup call before we start.</span> Applications close Friday, January 29 at 5:00 pm Central.</p>
 <label style="display: flex; flex-direction: column; gap: 8px; font-weight: 500">First name
 <input type="text" name="first_name" maxlength="120" autocomplete="given-name" required style="font: inherit; font-weight: 400; min-height: 52px; box-sizing: border-box; width: 100%; padding: 12px 14px; border: 0; background: #fffdf8; color: #1f2733"></label>
 <label style="display: flex; flex-direction: column; gap: 8px; font-weight: 500">Email
@@ -144,6 +145,7 @@ if(OPEN>0&&OPEN<15)document.querySelector('[data-seats]').textContent=W[OPEN].ch
 var ENDPOINT='https://nuxkwgbguvpaoigrzqqa.supabase.co/functions/v1/website-inquiry',KEY='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im51eGt3Z2JndXZwYW9pZ3J6cXFhIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzQ0NDc2ODAsImV4cCI6MjA5MDAyMzY4MH0.HWr4dykudUbTLfVntdLHKfCOJqGuKekOPz4hkYFT3K0';
 var form=document.getElementById('theform'),wait=document.getElementById('waitform');
 function show(which){form.hidden=which!=='apply';wait.hidden=which!=='wait';form.style.display=form.hidden?'none':'flex';wait.style.display=wait.hidden?'none':'flex';}
+if(Date.now()>=Date.parse('2027-01-22T17:00:00-06:00'))document.querySelectorAll('[data-early]').forEach(function(x){x.remove();});
 if(OPEN<1)document.querySelectorAll('[data-when]').forEach(function(x){x.hidden=x.getAttribute('data-when')==='open';});
 show(OPEN<1?'wait':'apply');
 document.querySelector('[data-towait]').addEventListener('click',function(){show('wait');wait.querySelector('h2').focus();});
