@@ -114,7 +114,7 @@
     }
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
-    #soft60-guide, #planners, #books, #print { scroll-margin-top: 5.5rem; }
+    #soft60-guide, #planners, #planner-collection, #books, #print { scroll-margin-top: 5.5rem; }
     body {
       font-family: 'Cormorant Garamond', Georgia, serif;
       background: var(--ivory);
@@ -645,7 +645,110 @@
   
 .planner-buy-actions{display:flex;flex-wrap:wrap;gap:.55rem;margin-top:.9rem;align-items:stretch}.planner-buy-actions .planner-buy{display:inline-flex;flex:1 1 125px;align-items:center;justify-content:center;gap:.4rem;min-height:44px;padding:.75rem .8rem;border:1px solid var(--ink);font:600 .68rem/1.3 Inter,sans-serif;letter-spacing:.025em;text-align:center;text-decoration:none;white-space:normal;box-sizing:border-box;transition:background .2s;color:var(--ink)}.planner-buy.digital{color:var(--ivory);background:var(--ink)}.planner-buy.print{background:transparent}.planner-buy.digital:hover,.planner-buy.print:hover{background:var(--gold);border-color:var(--gold);color:var(--ink)}.planner-buy-actions .planner-buy:focus-visible{outline:3px solid var(--gold);outline-offset:3px}.planner-buy-actions .planner-buy.pending{color:var(--muted);border-color:currentColor;opacity:.75;font-weight:500}.purchase-explainer{font:500 .72rem/1.5 Inter,sans-serif;color:var(--muted);margin-top:.65rem}.planner-buy-label{font:600 .61rem/1.3 Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-top:.8rem}.product-card{display:flex;flex-direction:column}.product-card>a.card-detail{height:auto;flex:1;display:flex;flex-direction:column}.product-card .card-purchase{margin-top:1.4rem;border-top:1px solid var(--rule);padding:1rem 1.45rem 1.25rem}.product-card .card-purchase .planner-buy-label{margin-top:0}.product-card .card-purchase .planner-buy-actions a{height:auto;flex-direction:row}.product-card .details-link{display:inline;height:auto;text-decoration:underline;text-underline-offset:3px;color:var(--ink)}@media(max-width:600px){.product-card .card-purchase{padding:1rem}.planner-buy-actions .planner-buy{flex-basis:115px}}
 
-#planners .section-head{padding-top:2rem;padding-bottom:1.75rem}#planners .product-grid{padding-top:1.5rem}#planners .card-cover-wrap{min-height:0;padding:1.15rem}#planners .card-cover-wrap img{height:285px;max-height:none}#planners .card-body{padding-top:1.1rem}#planners .card-purchase{margin-top:.9rem}@media(max-width:600px){#planners .card-cover-wrap img{height:270px}}
+#planner-collection .section-head{padding-top:2rem;padding-bottom:1.75rem}#planner-collection .product-grid{padding-top:1.5rem}#planner-collection .card-cover-wrap{min-height:0;padding:1.15rem}#planner-collection .card-cover-wrap img{height:285px;max-height:none}#planner-collection .card-body{padding-top:1.1rem}#planner-collection .card-purchase{margin-top:.9rem}@media(max-width:600px){#planner-collection .card-cover-wrap img{height:270px}}
+
+/* Product-first seasonal feature, existing checkout and catalog destinations preserved. */
+.shop-start{scroll-margin-top:4.6rem}
+.bundle-hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);align-items:center;gap:clamp(1.5rem,4vw,4.5rem);padding:clamp(1.6rem,3vw,3rem) max(4vw,calc((100vw - 1180px)/2));background:#4b2835;color:var(--ivory);border-bottom:1px solid var(--rule)}
+.bundle-copy{min-width:0;display:flex;flex-direction:column;gap:.75rem}
+.bundle-copy .kicker{color:#e9cfa3;letter-spacing:.18em;font-size:.64rem}
+.bundle-copy h1{font:400 clamp(2.7rem,4.7vw,4.7rem)/.96 Italiana,Georgia,serif;letter-spacing:-.02em}
+.bundle-includes{font-size:clamp(1.12rem,1.55vw,1.42rem);line-height:1.35;color:#f7f0e6;max-width:34rem}
+.bundle-price{display:flex;gap:.8rem;align-items:baseline;flex-wrap:wrap;font:500 .85rem/1.35 Inter,sans-serif}
+.bundle-price strong{font-size:1.65rem;color:white}
+.bundle-price s{color:#e1ccd1}
+.bundle-price span{font-size:.7rem;color:#f4deb7}
+.bundle-actions{display:flex;align-items:center;flex-wrap:wrap;gap:.7rem 1rem}
+.bundle-buy{background:#f4e7cf;color:#422632;display:inline-flex;align-items:center;justify-content:center;min-height:48px;font-size:.75rem;font-weight:600;letter-spacing:.06em}
+.bundle-buy:hover{background:white;color:#422632}
+.bundle-details{font:500 .75rem/1.3 Inter,sans-serif;color:#f7e8d2;text-decoration:underline;text-underline-offset:4px;padding:.6rem 0}
+.bundle-note{font:400 .7rem/1.4 Inter,sans-serif;color:#ebdce0}
+.bundle-art{display:flex;align-items:center;justify-content:center;gap:clamp(.55rem,1.8vw,1.5rem);min-width:0;padding:.6rem;isolation:isolate}
+.bundle-art img{width:44%;max-width:190px;height:auto;max-height:272px;object-fit:contain;filter:drop-shadow(0 12px 17px rgba(0,0,0,.26))}
+.bundle-art .bundle-wealth{transform:rotate(-4deg)}.bundle-art .bundle-book{transform:rotate(4deg)}
+.bundle-hero a:focus-visible,.jump-nav a:focus-visible{outline:3px solid #d4b47c;outline-offset:4px}
+.jump-nav{position:static;justify-content:center;padding:0;border-bottom:1px solid var(--rule)}
+.jump-nav a{padding:.85rem 1.15rem;letter-spacing:.13em}
+#planner-collection .section-head{max-width:1180px;margin:auto;padding:1.45rem 4vw .95rem;border-bottom:none}
+#planner-collection .section-head .kicker{margin-bottom:.4rem}
+#planner-collection .section-head h2{font-size:clamp(2rem,3vw,3rem)}
+#planner-collection .product-grid{padding-top:.55rem;padding-bottom:2.3rem;gap:1rem}
+#planner-collection .card-cover-wrap{padding:1rem}
+#planner-collection .card-cover-wrap img{height:220px}
+#planner-collection .card-body{gap:.45rem;padding:1rem 1rem 0}
+#planner-collection .card-desc{line-height:1.4}
+#planner-collection .card-purchase{padding:.8rem 1rem 1rem;margin-top:.8rem}
+#planner-collection .planner-buy-actions{margin-top:.5rem}
+#planner-collection .planner-buy-label{display:none}
+#planner-collection .purchase-explainer{font-size:.68rem}
+#books .section-head,#soft60-guide .section-head,#print .section-head{padding-top:2rem;padding-bottom:1.2rem}
+@media(max-width:760px){
+  .bundle-hero{grid-template-columns:minmax(0,1fr) minmax(100px,32%);gap:.7rem;padding:1.25rem 5vw}
+  .bundle-copy{gap:.55rem}
+  .bundle-copy h1{font-size:clamp(2rem,7.2vw,3.3rem)}
+  .desktop-break{display:none}
+  .bundle-includes{font-size:1.05rem;line-height:1.28}
+  .bundle-price{gap:.3rem .55rem;font-size:.75rem}
+  .bundle-price strong{font-size:1.4rem}
+  .bundle-art{gap:0;padding:.15rem;flex-direction:column;align-self:center}
+  .bundle-art img{width:86%;max-width:108px;max-height:140px}
+  .bundle-art .bundle-book{margin-top:-.6rem;margin-left:.85rem}
+  .bundle-buy{padding:.7rem .75rem;min-height:44px;font-size:.69rem;letter-spacing:.02em;width:100%}
+  .bundle-details{padding:.2rem 0;font-size:.68rem}
+  .bundle-note{font-size:.64rem}
+  .jump-nav{justify-content:flex-start}
+  .jump-nav a{padding:.8rem 1rem}
+  #planner-collection .product-grid{grid-template-columns:1fr;padding:0 5vw 2rem}
+  #planner-collection .section-head{padding:1.1rem 5vw .8rem}
+  #planner-collection .product-card>a.card-detail{display:grid;grid-template-columns:106px minmax(0,1fr);align-items:center}
+  #planner-collection .card-cover-wrap{padding:.65rem;min-height:0}
+  #planner-collection .card-cover-wrap img{height:auto;max-height:138px}
+  #planner-collection .card-body{padding:.65rem .85rem .65rem .6rem}
+  #planner-collection .card-title{font-size:1.45rem}
+  #planner-collection .card-desc{font-size:.94rem;line-height:1.3}
+  #planner-collection .card-purchase{margin-top:0;padding:.65rem .8rem .75rem}
+}
+@media(max-width:340px){.bundle-hero{grid-template-columns:1fr}.bundle-art{display:none}.bundle-buy{width:auto}}
+
+.inside-section,.shop-faq{max-width:1180px;margin:0 auto;padding:2rem 4vw 2.5rem;border-bottom:1px solid var(--rule)}
+.inside-section header{max-width:58rem;margin-bottom:1rem}
+.inside-section h2,.shop-faq h2{font:400 clamp(2rem,3.2vw,3.3rem)/1.05 Italiana,Georgia,serif;margin:.45rem 0 .65rem}
+.inside-section header>p:last-child{font-size:1.12rem;line-height:1.45;color:var(--soft)}
+.inside-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.9rem}
+.inside-grid a{display:flex;min-width:0;flex-direction:column;background:#fbf8f2;border:1px solid var(--rule)}
+.inside-grid img{width:100%;height:240px;object-fit:contain;padding:.8rem;background:var(--ivory2)}
+.inside-grid span{font:600 .73rem/1.5 Inter,sans-serif;padding:.75rem;text-decoration:underline;text-underline-offset:3px}
+.review-proof{display:grid;grid-template-columns:1fr 1fr;gap:1rem;padding-top:1.2rem}
+.review-proof>div{border:1px solid var(--rule);padding:1.3rem;background:#fbf8f2}
+.review-proof blockquote,.review-proof h3{font:400 1.6rem/1.2 Italiana,Georgia,serif;margin:.7rem 0}
+.review-proof p:last-child{font-size:1rem;color:var(--soft)}
+.review-proof a,.shop-faq details a{text-decoration:underline;text-underline-offset:3px}
+.shop-faq details{border-top:1px solid var(--rule);padding:1rem 0}
+.shop-faq summary{cursor:pointer;font:600 .95rem/1.4 Inter,sans-serif;color:var(--ink)}
+.shop-faq details p{padding:.65rem 1.25rem 0;font-size:1.08rem;color:var(--soft)}
+.faq-cta{display:flex;gap:1rem;align-items:center;flex-wrap:wrap;padding-top:1rem}
+.faq-cta span{font:500 .75rem Inter,sans-serif;color:var(--muted)}
+@media(min-width:761px){#planner-collection .card-cover-wrap img{height:190px}}
+@media(max-width:760px){.inside-section,.shop-faq{padding:1.5rem 5vw}.inside-grid{grid-template-columns:1fr}.inside-grid a{display:grid;grid-template-columns:125px 1fr;align-items:center}.inside-grid img{height:150px}.review-proof{grid-template-columns:1fr}.review-proof>div{padding:1rem}}
+
+@media(min-width:761px){
+  .bundle-hero{padding-top:1.65rem;padding-bottom:1.65rem;gap:3rem}
+  .bundle-copy{gap:.55rem}
+  .bundle-copy h1{font-size:clamp(2.75rem,4vw,3.9rem)}
+  .bundle-includes{font-size:1.15rem}
+  .bundle-art{background:#e9dfd0;padding:.7rem}
+  .bundle-art img{max-height:228px;max-width:160px}
+  #planner-collection .product-card>a.card-detail{display:grid;grid-template-columns:117px minmax(0,1fr);align-items:center}
+  #planner-collection .card-cover-wrap{padding:.65rem;min-height:0}
+  #planner-collection .card-cover-wrap img{height:auto;max-height:150px}
+  #planner-collection .card-body{padding:.75rem .8rem .75rem .65rem}
+  #planner-collection .card-title{font-size:1.6rem}
+  #planner-collection .card-desc{font-size:.98rem}
+  #planner-collection .card-purchase{margin-top:0}
+}
+@media(min-width:961px){#planner-collection .purchase-explainer{min-height:2.05rem}}
+@media(min-width:761px) and (max-width:960px){.bundle-hero{gap:1rem}.bundle-art img{max-height:180px}#planner-collection .product-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.bundle-art{background:#e9dfd0;padding:.35rem}.bundle-copy .kicker{font-size:.57rem;letter-spacing:.13em}}
 </style>
 <script defer src="/assets/marketing-attribution.js"></script></head>
 <body>
@@ -665,30 +768,90 @@
   <a class="nav-cta" href="/soft60/">Join Soft60</a>
 </nav>
 
-<!-- HERO -->
-<section class="hero">
-  <div class="hero-copy">
-    <p class="kicker">Start with what feels loudest</p>
-    <h1>More money.<br>More beauty.<br><em>Less chaos.</em></h1>
-    <p>You do not need everything at once. Choose the part of your life asking for attention and start there.</p>
-    <div class="hero-actions">
-      <a class="btn-dark" href="https://payhip.com/buy?link=xlAZk" target="_blank" rel="noopener">Buy Wealth Digital · $27</a>
-      <a class="btn-outline" href="https://www.amazon.com/dp/B0HYHL4YD1" target="_blank" rel="noopener">Buy Wealth Print · $24.99</a>
-      <a class="btn-outline" href="#planners">Browse All Planners</a>
+<!-- FEATURED OFFER: legacy #planners entry lands here too -->
+<main id="planners" class="shop-start">
+<section class="bundle-hero" aria-labelledby="bundle-title">
+  <div class="bundle-copy">
+    <p class="kicker">New Year Frequency Reset · Ends Jan 14</p>
+    <h1 id="bundle-title">Get your year<br class="desktop-break"> started right.</h1>
+    <p class="bundle-includes">Start with the New Year Frequency Reset: the Wealth 2027 planner, bonuses, and Rich Grandma Energy ebook.</p>
+    <div class="bundle-price"><strong>$32</strong><s>$36.99 separately</s><span>Save $4.99</span></div>
+    <div class="bundle-actions">
+      <a class="btn-dark bundle-buy" href="https://payhip.com/order?link=PUpSD&amp;pricing_plan=ANzp59owBX" target="_blank" rel="noopener">Buy the bundle · $32</a>
+      <a class="bundle-details" href="https://payhip.com/b/PUpSD" target="_blank" rel="noopener">See what’s included →</a>
     </div>
+    <p class="bundle-note">Instant digital access. Includes the original planner and bonuses.</p>
   </div>
-  <div class="hero-photo">
-    <img src="/hero.jpg" alt="Shania Khan">
+  <a class="bundle-art" href="https://payhip.com/b/PUpSD" target="_blank" rel="noopener" aria-label="View the New Year Frequency Reset bundle">
+    <img class="bundle-wealth" src="/images/catalog/wealth-2027-cover.png" alt="Wealth Is a Frequency 2027 planner cover" fetchpriority="high">
+    <img class="bundle-book" src="/images/catalog/rich-grandma-energy-cover.jpg" alt="Rich Grandma Energy book cover">
+  </a>
+</section>
+<nav class="jump-nav" aria-label="Collection categories">
+  <a href="#planners">New Year bundle</a>
+  <a href="#planner-collection">Planners</a>
+  <a href="#books">Books</a>
+  <a href="#soft60-guide">Soft60 Guide</a>
+  <a href="#print">Print editions</a>
+</nav>
+
+<!-- DIGITAL PLANNERS -->
+<div id="planner-collection">
+  <div class="section-head">
+    <p class="kicker">New for 2027 · 76 pages each</p>
+    <h2>Choose your <em>reset.</em></h2>
+  </div>
+  <div class="product-grid">
+
+    <article class="product-card"><a class="card-detail" href="/shop/beauty-is-a-frequency/" aria-label="Explore Beauty Is a Frequency">
+        <div class="card-cover-wrap">
+          <img src="/images/catalog/beauty-2027-cover.png" alt="Beauty Is a Frequency 2027 edition cover">
+        </div>
+        <div class="card-body">
+          <span class="card-label">Beauty · 76-page 2027 edition</span>
+          <h3 class="card-title">Beauty Is a Frequency</h3>
+          <p class="card-desc">30 days of intentional beauty, personal style and self-respect.</p>
+        </div></a><div class="card-purchase"><p class="planner-buy-label">Buy Planner</p><div class="planner-buy-actions" aria-label="Buy Beauty planner"><a class="planner-buy digital" href="https://payhip.com/buy?link=ZeVcT" target="_blank" rel="noopener" aria-label="Buy Beauty digital planner for $27">Buy Digital <span>$27</span></a><span class="planner-buy pending" aria-label="Beauty print edition forthcoming">Print coming soon</span></div><p class="purchase-explainer">Digital includes bonuses. <a class="details-link" href="/shop/beauty-is-a-frequency/">View details</a></p></div></article>
+
+    <article class="product-card"><a class="card-detail" href="/shop/wealth-is-a-frequency/" aria-label="Explore Wealth Is a Frequency">
+        <div class="card-cover-wrap">
+          <img src="/images/catalog/wealth-2027-cover.png" alt="Wealth Is a Frequency 2027 edition cover">
+        </div>
+        <div class="card-body">
+          <span class="card-label">Wealth · 76-page 2027 edition</span>
+          <h3 class="card-title">Wealth Is a Frequency</h3>
+          <p class="card-desc">30 days of financial intention, better money decisions and self-trust.</p>
+        </div></a><div class="card-purchase"><p class="planner-buy-label">Buy Planner</p><div class="planner-buy-actions" aria-label="Buy Wealth planner"><a class="planner-buy digital" href="https://payhip.com/buy?link=xlAZk" target="_blank" rel="noopener" aria-label="Buy Wealth digital planner for $27">Buy Digital <span>$27</span></a><a class="planner-buy print" href="https://www.amazon.com/dp/B0HYHL4YD1" target="_blank" rel="noopener" aria-label="Buy Wealth printed planner for $24.99">Buy Print <span>$24.99</span></a></div><p class="purchase-explainer">Digital includes bonuses. Print is the workbook only. <a class="details-link" href="/shop/wealth-is-a-frequency/">View details</a></p></div></article>
+
+    <article class="product-card"><a class="card-detail" href="/shop/health-is-a-frequency/" aria-label="Explore Health Is a Frequency">
+        <div class="card-cover-wrap">
+          <img src="/images/catalog/health-2027-cover.png" alt="Health Is a Frequency 2027 edition cover">
+        </div>
+        <div class="card-body">
+          <span class="card-label">Health · 76-page 2027 edition</span>
+          <h3 class="card-title">Health Is a Frequency</h3>
+          <p class="card-desc">30 days of body trust, comfortable movement, rest and sustainable care.</p>
+        </div></a><div class="card-purchase"><p class="planner-buy-label">Buy Planner</p><div class="planner-buy-actions" aria-label="Buy Health planner"><a class="planner-buy digital" href="https://payhip.com/buy?link=cpN5C" target="_blank" rel="noopener" aria-label="Buy Health digital planner for $27">Buy Digital <span>$27</span></a><a class="planner-buy print" href="https://www.amazon.com/dp/B0HYHVR2W5" target="_blank" rel="noopener" aria-label="Buy Health printed planner for $24.99">Buy Print <span>$24.99</span></a></div><p class="purchase-explainer">Digital includes bonuses. Print is the workbook only. <a class="details-link" href="/shop/health-is-a-frequency/">View details</a></p></div></article>
+
+  </div>
+</div>
+
+<section class="inside-section" aria-labelledby="inside-title">
+  <header>
+    <p class="kicker">Actual pages from the 2027 editions</p>
+    <h2 id="inside-title">See what you’re getting.</h2>
+    <p>Each undated 76-page workbook gives you 30 distinct daily rituals, morning and evening prompts, four weekly reflections and a 30-day practice map. Start any day.</p>
+  </header>
+  <div class="inside-grid">
+    <a href="/shop/beauty-is-a-frequency/"><img src="/images/catalog/beauty-2027-day-one-preview.jpg" alt="Actual Beauty Is a Frequency 2027 daily practice preview" loading="lazy"><span>Inside Beauty · View details →</span></a>
+    <a href="/shop/wealth-is-a-frequency/"><img src="/images/catalog/wealth-2027-day-one-preview.jpg" alt="Actual Wealth Is a Frequency 2027 daily practice preview" loading="lazy"><span>Inside Wealth · View details →</span></a>
+    <a href="/shop/health-is-a-frequency/"><img src="/images/catalog/health-2027-day-one-preview.jpg" alt="Actual Health Is a Frequency 2027 daily practice preview" loading="lazy"><span>Inside Health · View details →</span></a>
+  </div>
+  <div class="review-proof">
+    <div><p class="kicker">Independent book review · Rich Grandma Energy</p><blockquote>“enjoyable, short and easy to read.”</blockquote><p><a href="https://www.mehach.com/en/book-review-rich-grandma-energy-by-shania-khan-4679/" target="_blank" rel="noopener">Anh, Mehach, March 2026 · Read the review →</a></p></div>
+    <div><p class="kicker">Meet the author</p><h3>Written by Shania Khan</h3><p>Founder of Soft60 and author of Rich Grandma Energy, an Amazon #1 New Release. Featured in <a href="https://www.vogue.fr/article/mode-manifestation-shabiller-pour-reussir-sa-rentree" target="_blank" rel="noopener">Vogue France</a> for her perspective on fashion and identity.</p></div>
   </div>
 </section>
-
-<!-- JUMP NAV -->
-<nav class="jump-nav" aria-label="Collection categories">
-  <a href="#soft60-guide">Soft60 Guide</a>
-<a href="#planners">Digital Planners</a>
-  <a href="#books">Books</a>
-  <a href="#print">Print Planners</a>
-</nav>
 
 <!-- SOFT60 GUIDE -->
 <div id="soft60-guide">
@@ -705,53 +868,13 @@
       <h3>Soft60 Guide</h3>
       <p>A 93-page, 60-day practice for nervous system regulation, reducing everyday urgency, and proving that gentle can still create real change.</p>
       <div class="featured-actions">
-        <a class="btn-dark" href="/shop/soft60-guide/">Explore the Guide &mdash; $17</a>
+        <a class="btn-dark" href="https://payhip.com/buy?link=yxfnl" target="_blank" rel="noopener">Buy Digital · $17</a>
+        <a class="btn-outline" href="/shop/soft60-guide/">View guide details</a>
         <a class="btn-outline" href="/nervous-system-reset/">Read the Method</a>
       </div>
       <p class="featured-note"><a href="https://a.co/d/02DMl1Il" target="_blank" rel="noopener">Prefer print? Buy on Amazon</a></p>
     </div>
   </article>
-</div>
-
-<!-- DIGITAL PLANNERS -->
-<div id="planners">
-  <div class="section-head">
-    <p class="kicker">Digital and print editions</p>
-    <h2>The Frequency <em>Planner</em></h2>
-  </div>
-  <div class="product-grid">
-
-    <article class="product-card"><a class="card-detail" href="/shop/beauty-is-a-frequency/" aria-label="Explore Beauty Is a Frequency">
-        <div class="card-cover-wrap">
-          <img src="/images/catalog/beauty-2027-cover.png" alt="Beauty Is a Frequency 2027 edition cover">
-        </div>
-        <div class="card-body">
-          <span class="card-label">Beauty · 76-page 2027 edition</span>
-          <h3 class="card-title">Beauty Is a Frequency</h3>
-          <p class="card-desc">A new 30-day practice in beauty, self-possession and self-respect, with research-informed rituals and reflections.</p>
-        </div></a><div class="card-purchase"><p class="planner-buy-label">Buy Planner</p><div class="planner-buy-actions" aria-label="Buy Beauty planner"><a class="planner-buy digital" href="https://payhip.com/buy?link=ZeVcT" target="_blank" rel="noopener" aria-label="Buy Beauty digital planner for $27">Buy Digital <span>$27</span></a><span class="planner-buy pending" aria-label="Beauty print edition forthcoming">Print coming soon</span></div><p class="purchase-explainer">Digital includes bonuses. <a class="details-link" href="/shop/beauty-is-a-frequency/">View details</a></p></div></article>
-
-    <article class="product-card"><a class="card-detail" href="/shop/wealth-is-a-frequency/" aria-label="Explore Wealth Is a Frequency">
-        <div class="card-cover-wrap">
-          <img src="/images/catalog/wealth-2027-cover.png" alt="Wealth Is a Frequency 2027 edition cover">
-        </div>
-        <div class="card-body">
-          <span class="card-label">Wealth · 76-page 2027 edition</span>
-          <h3 class="card-title">Wealth Is a Frequency</h3>
-          <p class="card-desc">A new 30-day practice in financial intention, money decisions and self-trust, with research-informed rituals and reflections.</p>
-        </div></a><div class="card-purchase"><p class="planner-buy-label">Buy Planner</p><div class="planner-buy-actions" aria-label="Buy Wealth planner"><a class="planner-buy digital" href="https://payhip.com/buy?link=xlAZk" target="_blank" rel="noopener" aria-label="Buy Wealth digital planner for $27">Buy Digital <span>$27</span></a><a class="planner-buy print" href="https://www.amazon.com/dp/B0HYHL4YD1" target="_blank" rel="noopener" aria-label="Buy Wealth printed planner for $24.99">Buy Print <span>$24.99</span></a></div><p class="purchase-explainer">Digital includes bonuses. Print is the workbook only. <a class="details-link" href="/shop/wealth-is-a-frequency/">View details</a></p></div></article>
-
-    <article class="product-card"><a class="card-detail" href="/shop/health-is-a-frequency/" aria-label="Explore Health Is a Frequency">
-        <div class="card-cover-wrap">
-          <img src="/images/catalog/health-2027-cover.png" alt="Health Is a Frequency 2027 edition cover">
-        </div>
-        <div class="card-body">
-          <span class="card-label">Health · 76-page 2027 edition</span>
-          <h3 class="card-title">Health Is a Frequency</h3>
-          <p class="card-desc">A new 30-day practice in living in your body, rest and sustainable care, with research-informed rituals and reflections.</p>
-        </div></a><div class="card-purchase"><p class="planner-buy-label">Buy Planner</p><div class="planner-buy-actions" aria-label="Buy Health planner"><a class="planner-buy digital" href="https://payhip.com/buy?link=cpN5C" target="_blank" rel="noopener" aria-label="Buy Health digital planner for $27">Buy Digital <span>$27</span></a><a class="planner-buy print" href="https://www.amazon.com/dp/B0HYHVR2W5" target="_blank" rel="noopener" aria-label="Buy Health printed planner for $24.99">Buy Print <span>$24.99</span></a></div><p class="purchase-explainer">Digital includes bonuses. Print is the workbook only. <a class="details-link" href="/shop/health-is-a-frequency/">View details</a></p></div></article>
-
-  </div>
 </div>
 
 <!-- BOOKS -->
@@ -764,7 +887,7 @@
 
     <article class="book-card">
       <a class="book-cover-link" href="/books/rich-grandma-energy/" aria-label="Explore Rich Grandma Energy">
-        <img class="book-cover" src="https://pe56d.s3.amazonaws.com/o_1k0bd16jj17dd18dg69j1ff51q1l1a.png" alt="Rich Grandma Energy book cover">
+        <img class="book-cover" src="/images/catalog/rich-grandma-energy-cover.jpg" alt="Rich Grandma Energy book cover">
       </a>
       <div class="book-info">
         <span class="card-label">Rich Grandma Energy</span>
@@ -796,19 +919,6 @@
 
   </div>
 </div>
-
-<section class="ambient-break" aria-label="Tuscan hillside in a light breeze">
-  <video id="tuscanyAmbient" autoplay muted loop playsinline preload="metadata" poster="/hero.jpg">
-    <source src="https://nuxkwgbguvpaoigrzqqa.supabase.co/storage/v1/object/public/soft60-assets/ambient/restore/tuscany-birds.mp4" type="video/mp4">
-  </video>
-  <div class="ambient-copy">
-    <p class="kicker" style="color:rgba(247,243,236,.78)">A slower kind of richness</p>
-    <h2>Make room for a life<br>that feels like yours.</h2>
-    <p>Some rituals belong on a screen. Some want paper, a pen, and a table in the sunlight.</p>
-    <button class="sound-toggle" id="tuscanySound" type="button" aria-pressed="false">Play Tuscany sound</button>
-    <button class="sound-toggle" id="tuscanyMotion" type="button" aria-controls="tuscanyAmbient">Pause video</button>
-  </div>
-</section>
 
 <!-- PRINT PLANNERS -->
 <div id="print">
@@ -860,6 +970,17 @@
   </div>
 </div>
 
+<section class="shop-faq" aria-labelledby="shop-faq-title">
+  <h2 id="shop-faq-title">Before you choose.</h2>
+  <details><summary>What is included in the $32 January bundle?</summary><p>The Wealth Is a Frequency 2027 digital planner, its existing bonus files and the Rich Grandma Energy digital book. The bundle contains no printed copies. Offer ends January 14.</p></details>
+  <details><summary>Should I buy digital or print?</summary><p>Digital planners are instant-download PDFs with the original editions and existing bonuses included. Amazon paperbacks contain the 76-page 2027 workbook only. Choose whichever format you will use.</p></details>
+  <details><summary>Do I have to start on January 1?</summary><p>No. The new planners are undated and designed for 30 days of practice. Begin whenever you are ready.</p></details>
+  <details><summary>How do I receive my digital purchase?</summary><p>Payhip provides download access after checkout. For a prior purchase or download issue, visit the <a href="/legacy-support/">support page</a>.</p></details>
+  <p class="faq-cta"><a class="btn-dark" href="https://payhip.com/order?link=PUpSD&amp;pricing_plan=ANzp59owBX" target="_blank" rel="noopener">Start with the $32 bundle</a> <span>Offer ends January 14.</span></p>
+</section>
+
+</main>
+
 <!-- SINGLE SUPPORT LINE -->
 <div class="support-strip">
   <p>Prior purchase or download question?</p>
@@ -882,42 +1003,7 @@
   <div class="copyright">&copy; 2026 Shania Khan &middot; All Rights Reserved</div>
 </footer>
 
-<script>
-  const oceanAmbient = document.getElementById('oceanAmbient');
-  const oceanSound = document.getElementById('oceanSound');
-  if (oceanAmbient && oceanSound) {
-    oceanSound.addEventListener('click', () => {
-      oceanAmbient.muted = !oceanAmbient.muted;
-      const isPlaying = !oceanAmbient.muted;
-      oceanSound.textContent = isPlaying ? 'Mute ocean sound' : 'Play ocean sound';
-      oceanSound.setAttribute('aria-pressed', String(isPlaying));
-      if (isPlaying) oceanAmbient.play().catch(() => {});
-    });
-  }
-  const tuscanyAmbient = document.getElementById('tuscanyAmbient');
-  const tuscanySound = document.getElementById('tuscanySound');
-  if (tuscanyAmbient && tuscanySound) {
-    tuscanySound.addEventListener('click', () => {
-      tuscanyAmbient.muted = !tuscanyAmbient.muted;
-      const isPlaying = !tuscanyAmbient.muted;
-      tuscanySound.textContent = isPlaying ? 'Mute Tuscany sound' : 'Play Tuscany sound';
-      tuscanySound.setAttribute('aria-pressed', String(isPlaying));
-      if (isPlaying) tuscanyAmbient.play().catch(() => {});
-    });
-  }
-  const tuscanyMotion = document.getElementById('tuscanyMotion');
-  if (tuscanyAmbient && tuscanyMotion) {
-    const sync = () => { tuscanyMotion.textContent = tuscanyAmbient.paused ? 'Play video' : 'Pause video'; };
-    tuscanyAmbient.addEventListener('play', sync);
-    tuscanyAmbient.addEventListener('pause', sync);
-    tuscanyMotion.addEventListener('click', () => {
-      if (tuscanyAmbient.paused) tuscanyAmbient.play().catch(() => {});
-      else tuscanyAmbient.pause();
-    });
-    if (matchMedia('(prefers-reduced-motion: reduce)').matches) { tuscanyAmbient.autoplay = false; tuscanyAmbient.pause(); }
-    sync();
-  }
-</script>
+
 
 </body>
 </html>
